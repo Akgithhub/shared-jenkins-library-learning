@@ -1,4 +1,4 @@
 (root)
 +- vars
 |   +- foo.groovy          # for global 'foo' variable
-|   +- foo.txt             # help for 'foo' variable
+|   +- help.txt             # help for 'foo' variable
